@@ -1,0 +1,10 @@
+relationship 25d22c96-60fe-4662-80ae-1b6d9d21e51c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: orders.order_date
+	toColumn: LocalDateTable_0234b8c3-f667-45d4-ab0e-37f706a6cb7d.Date
+
+relationship AutoDetected_63dfe244-065e-4c95-8365-23604d0207c4
+	crossFilteringBehavior: bothDirections
+	fromColumn: orders.customer_id
+	toColumn: customers.customer_id
+

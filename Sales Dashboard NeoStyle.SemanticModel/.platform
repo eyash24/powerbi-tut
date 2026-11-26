@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Sales Dashboard NeoStyle"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "45d6b7ff-34ea-4ce1-b34f-c1acbc69c865"
+  }
+}
